@@ -1,0 +1,27 @@
+FROM carlasim/carla:0.9.15
+# 切换 root 用户安装依赖
+USER root
+RUN apt-get update -y --allow-releaseinfo-change && \
+    apt-get install -y \
+        libjpeg-turbo8 \
+        libjpeg-turbo8-dev \
+        libpng16-16 \
+        libomp5 \
+        libtiff5 \
+        libtiff5-dev \
+        xdg-utils \
+        libasound2-plugins \
+        libjpeg8 \  
+        libglib2.0-0 \  
+        libsm6 \  
+        libxext6 \  
+        libxrender-dev \  
+        python3-pip && \
+    pip3 install --upgrade pip --no-cache-dir && \
+    pip3 install --no-cache-dir scikit-build numpy && \
+    pip3 install --no-cache-dir opencv-python-headless==4.5.5.64 && \
+    apt-get clean && \
+    rm -rf /var/lib/apt/lists/*
+# 回到 carla 用户，避免 root 警告
+USER carla
+WORKDIR /home/carla

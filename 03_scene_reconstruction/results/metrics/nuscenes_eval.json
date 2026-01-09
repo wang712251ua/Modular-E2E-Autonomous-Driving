@@ -1,0 +1,17 @@
+{
+  "experiment_name": "unnamed",
+  "method_name": "splatfacto",
+  "checkpoint": "outputs/unnamed/splatfacto/2025-12-21_160325/nerfstudio_models/step-000029999.ckpt",
+  "results": {
+    "psnr": 16.49660873413086,
+    "psnr_std": 1.9095345735549927,
+    "ssim": 0.6137692332267761,
+    "ssim_std": 0.02443733438849449,
+    "lpips": 0.5521963834762573,
+    "lpips_std": 0.10037073493003845,
+    "num_rays_per_sec": 17030768.0,
+    "num_rays_per_sec_std": 14503298.0,
+    "fps": 11.826922416687012,
+    "fps_std": 10.071734428405762
+  }
+}

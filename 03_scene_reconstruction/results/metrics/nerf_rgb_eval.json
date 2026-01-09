@@ -1,0 +1,17 @@
+{
+  "experiment_name": "unnamed",
+  "method_name": "nerfacto",
+  "checkpoint": "outputs/unnamed/nerfacto/2025-12-22_110758/nerfstudio_models/step-000029999.ckpt",
+  "results": {
+    "psnr": 18.11445426940918,
+    "psnr_std": 2.66452693939209,
+    "ssim": 0.6453612446784973,
+    "ssim_std": 0.015414604917168617,
+    "lpips": 0.5520565509796143,
+    "lpips_std": 0.08952558040618896,
+    "num_rays_per_sec": 300446.625,
+    "num_rays_per_sec_std": 17079.654296875,
+    "fps": 0.20864349603652954,
+    "fps_std": 0.011860874481499195
+  }
+}

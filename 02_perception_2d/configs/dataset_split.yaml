@@ -1,0 +1,5 @@
+path: /home/ubuntu/Autonomous/data/dataset_yolo_clean
+train: train/images
+val: val/images
+nc: 5
+names: ['Vehicle', 'Bike', 'Motorbike', 'TrafficLight', 'TrafficSign']
