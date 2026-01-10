@@ -1,0 +1,20 @@
+# kitti_autodrive.yaml - YOLOv8 训练配置
+
+# 1. 设置根目录（你的数据基础路径）
+path: /home/ubuntu/Autonomous/data/yolo_data_eval 
+
+# 2. 训练和验证图像/标签目录 (路径相对于上面的 path)
+train: images/train
+val: images/val
+
+# 3. 类别名称 (KITTI 核心类别)
+nc: 8 
+names:
+  0: car
+  1: van
+  2: truck
+  3: pedestrian
+  4: bicyclist
+  5: motorcyclist
+  6: traffic_light
+  7: traffic_sign

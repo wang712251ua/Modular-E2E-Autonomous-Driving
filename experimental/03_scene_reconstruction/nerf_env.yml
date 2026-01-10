@@ -1,0 +1,26 @@
+name: nerf_env
+channels:
+  - defaults
+dependencies:
+  - python=3.10
+  - pip
+  - pip:
+      # --- Core 3D Framework ---
+      # This is the main library we are using
+      - nerfstudio==1.1.5
+
+      # --- PyTorch (must match CUDA version) ---
+      # We use CUDA 11.8 versions
+      - torch==2.7.1+cu118 --index-url https://download.pytorch.org/whl/cu118
+      - torchvision==0.22.1+cu118 --index-url https://download.pytorch.org/whl/cu118
+      - torchaudio==2.7.1+cu118 --index-url https://download.pytorch.org/whl/cu118
+
+      # --- Key Utility Libraries (from our debugging) ---
+      # For 3D processing and visualization
+      - gsplat==1.4.0
+      - open3d==0.19.0
+      
+      # For data processing (KITTI, images, math)
+      - pykitti==0.3.1
+      - opencv-python-headless==4.10.0.84
+      - numpy==1.26.4
